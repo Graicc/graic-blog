@@ -15,7 +15,7 @@
 		],
 		['Memento mori &mdash; Remember you must die.', 'Unknown'],
 		['When a measure becomes a target, it ceases to be a good measure.', 'Charles Goodhart'],
-		['The best way to predict the future is to create it.', 'Peter Drucker'],
+		['The best way to predict the future is to invent it.', 'Alan Kay'],
 		[
 			'The competent programmer is fully aware of the limited size of his own skull. He therefore approaches his task with full humility, and avoids clever tricks like the plague.',
 			'Edsger Dijkstra'
